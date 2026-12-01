@@ -386,7 +386,7 @@ def build_pull_request(entry: dict[str, object], display_name: str, display_desc
             screenshot_lines.extend(f"  - {url}" for url in screenshots)
 
     lines = [
-        f"<!-- Suggested PR title: Add {display_name} to store -->",
+        f"<!-- Suggested PR title: Add {display_name} plugin to store -->",
         "",
         "## Summary",
         "",
@@ -466,7 +466,7 @@ def main() -> int:
     print_message("Generated:")
     print_message(f"  {display_path(entry_path)}")
     print_message(f"  {display_path(pr_path)}")
-    print_message(f"Suggested PR title: Add {display_name} to store")
+    print_message(f"Suggested PR title: Add {display_name} plugin to store")
     return 0
 
 
