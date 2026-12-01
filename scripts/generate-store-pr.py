@@ -111,8 +111,7 @@ def resolve_repo_url(root: Path, plugin_data: dict[str, object], override: str |
             return normalized
 
     raise SystemExit(
-        "Could not determine the GitHub repository URL. "
-        "Set Website in plugin.json or pass --repo https://github.com/<owner>/<repo>."
+        "Could not determine the GitHub repository URL. " "Set Website in plugin.json or pass --repo https://github.com/<owner>/<repo>."
     )
 
 
@@ -275,10 +274,7 @@ def resolve_icon(
         if (root / candidate).exists():
             return resolve_asset(root, candidate, repo_url, branch, "icon")
 
-    raise SystemExit(
-        "Could not determine a public icon URL. "
-        "Add Icon to plugin.json or pass --icon <path-or-url>."
-    )
+    raise SystemExit("Could not determine a public icon URL. " "Add Icon to plugin.json or pass --icon <path-or-url>.")
 
 
 def detect_screenshots(root: Path) -> list[str]:
@@ -435,8 +431,7 @@ def main() -> int:
         package = read_package_name(root, display_name)
         if not package:
             raise SystemExit(
-                "Could not determine the release asset name. "
-                "Set a wox.plugin.<name>.wox archive name in the Makefile or pass --asset."
+                "Could not determine the release asset name. " "Set a wox.plugin.<name>.wox archive name in the Makefile or pass --asset."
             )
         package_name = f"wox.plugin.{package}.wox"
 
